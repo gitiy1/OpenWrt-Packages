@@ -17,9 +17,10 @@ jobs:
       fail-fast: false
       matrix:
         info:
-          - '{ "BRANCH": "openwrt-25.12"}'
-          - '{ "BRANCH": "openwrt-24.10"}'
-          - '{ "BRANCH": "openwrt-23.05"}'
+          # - '{ "BRANCH": "openwrt-25.12"}'
+          # - '{ "BRANCH": "openwrt-24.10"}'
+          # - '{ "BRANCH": "openwrt-23.05"}'
+          - '{ "BRANCH": "openwrt-21.02"}'
 
     steps:
       - name: Checkout Repo
